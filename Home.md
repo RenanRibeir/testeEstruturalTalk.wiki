@@ -6,4 +6,4 @@ Service
 Repository
 ![carbon-2](https://github.com/user-attachments/assets/069b6f7b-8622-4793-848d-ac39ec7b9164)
 
-Dessa forma operações básicas de crud não precisam ser repetidas, gostaria de tirar genericamente o modelo, mas não achei como fazer isso com PHP.
+Dessa forma operações básicas de crud não precisam ser repetidas, gostaria de utilizar tipos genéricos para o modelo, mas não achei como fazer isso com PHP.
